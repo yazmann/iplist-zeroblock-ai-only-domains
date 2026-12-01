@@ -24,8 +24,10 @@
 Домены всех 17 AI-сервисов. В файле нет IPv4, IPv6 и подсетей. Домены, которые могут мешать Microsoft 365, отмечены знаком `#`.
 
 ```text
-https://raw.githubusercontent.com/yazmann/iplist-zeroblock-ai-only-domains/main/ai-only-domains.txt
+https://da.gd/cFaswi
 ```
+
+Если короткая ссылка не загружается в ZeroBlock, используйте [прямую ссылку GitHub](https://raw.githubusercontent.com/yazmann/iplist-zeroblock-ai-only-domains/main/ai-only-domains.txt).
 
 Этот вариант уменьшает риск, что трафик Apple, Google Play или других сервисов попадёт в туннель из-за общей подсети. Некоторые функции AI могут работать хуже, если подключаются напрямую по IP.
 
