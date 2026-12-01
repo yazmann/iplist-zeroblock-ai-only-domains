@@ -2,10 +2,14 @@
 
 Домены, IPv4, IPv6 и подсети всех 17 сервисов из группы AI в [IPList](https://iplist.my-handbook.ru/ru), включая Copilot. Записи сгруппированы по сервисам.
 
-Отключите встроенный AI в Community Lists и добавьте [RAW-ссылку на список](
-https://raw.githubusercontent.com/yazmann/iplist-ai-zeroblock-for-office365/refs/heads/main/iplist-ai-zeroblock-for-office365.txt
-) в User Lists.
+Отключите встроенный AI в Community Lists и добавьте [RAW-ссылку на список](https://raw.githubusercontent.com/yazmann/iplist-ai-zeroblock-for-office365/refs/heads/main/iplist-ai-zeroblock-for-office365.txt) в User Lists.
 
 Потенциально конфликтующие записи помечены комментариями в конце каждой подгруппы. Удалите начальный символ # и пробел, чтобы включить выбранную запись. Раскомментирование может нарушить работу Microsoft 365, OneDrive, SharePoint, Teams, Power BI и других сервисов Microsoft при включённом ZeroBlock.
+
+## Возможные сбои
+
+- **Microsoft 365.** Отключённые пересечения уменьшают вероятность того, что OneDrive, SharePoint, Outlook, Teams или Power BI попадут в туннель через этот список. Другие секции ZeroBlock могут по-прежнему перехватывать их трафик. [Адреса Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges)
+- **Microsoft Copilot.** Часть его доменов и общих адресов входа Microsoft закомментирована. Если вашему Copilot требуется туннель, возможны проблемы с открытием сервиса, входом или ответами. Основные правила для доменов GitHub Copilot остаются активными. [Требования Microsoft Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-minimum-requirements-rollout) · [Адреса GitHub Copilot](https://docs.github.com/en/copilot/reference/copilot-allowlist-reference)
+- **ChatGPT.** Правила для доменов чата и загрузки файлов остаются активными. Опубликованные IPv4-адреса голосового режима не покрываются активными IP-правилами этого списка. Если голосу требуется туннель, звонок может не установиться или прерываться. [Сетевые требования ChatGPT](https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps)
 
 Сверка выполнена по [Microsoft 365 Worldwide](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges), [Azure Public](https://www.microsoft.com/en-us/download/details.aspx?id=56519), документации Power BI, Fabric и Power Platform и выборочным DNS-ответам. Адреса Microsoft могут меняться.
