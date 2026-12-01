@@ -24,10 +24,12 @@
 Домены всех 17 AI-сервисов. В файле нет IPv4, IPv6 и подсетей. Домены, которые могут мешать Microsoft 365, отмечены знаком `#`.
 
 ```text
-https://da.gd/cFaswi
+https://raw.githubusercontent.com/yazmann/iplist-zeroblock-ai-only-domains/refs/heads/main/d.txt
 ```
 
-Если короткая ссылка не загружается в ZeroBlock, используйте [прямую ссылку GitHub](https://raw.githubusercontent.com/yazmann/iplist-zeroblock-ai-only-domains/main/d.txt).
+Этот TXT содержит по одному домену на строку. Прямая ссылка открывается без перенаправления. Те же домены доступны в [JSON для User Lists](https://raw.githubusercontent.com/yazmann/iplist-zeroblock-ai-only-domains/refs/heads/main/d.json). Подключайте один из двух файлов.
+
+Если роутер не может скачать список, откройте TXT, скопируйте его содержимое и вставьте в **User Domains Input → Text**. Уберите ссылку на доменный список из **User Lists** на время этой проверки. [Список с группами и пояснениями](./ai-only-domains.txt)
 
 Этот вариант уменьшает риск, что трафик Apple, Google Play или других сервисов попадёт в туннель из-за общей подсети. Некоторые функции AI могут работать хуже, если подключаются напрямую по IP.
 
@@ -39,6 +41,6 @@ https://da.gd/cFaswi
 https://raw.githubusercontent.com/yazmann/iplist-zeroblock-ai-only-domains/main/ai.txt
 ```
 
-Выключенные адреса собраны в конце каждой группы и отмечены знаком `#`. Если редактируете свою копию файла, можно включить нужный адрес, убрав в начале строки знак `#` и пробел. После этого перебои с Microsoft 365 могут вернуться.
+В полном и сгруппированном файлах выключенные адреса собраны в конце каждой группы и отмечены знаком `#`. Если редактируете свою копию файла, можно включить нужный адрес, убрав в начале строки знак `#` и пробел. После этого перебои с Microsoft 365 могут вернуться.
 
 Адреса сверены с опубликованными списками Microsoft и могут меняться. [Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges) · [Azure](https://www.microsoft.com/en-us/download/details.aspx?id=56519)

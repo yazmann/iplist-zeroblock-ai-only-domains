@@ -1,19 +1,7 @@
-# IPList AI для ZeroBlock. Только домены, все 17 сервисов из группы AI.
-# Домены, которые могут мешать Microsoft 365, оставлены с # в начале строки.
-# Удалите начальный # и пробел, чтобы включить адрес в своей копии файла.
-
-# === aistudio.google.com ===
-# Домены. Активно: 2. Отключено: 0.
 alkalimakersuite-pa.clients6.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
-
-# === canva.com ===
-# Домены. Активно: 2. Отключено: 0.
 canva-apps.com
 canva.com
-
-# === chatgpt.com ===
-# Домены. Активно: 36. Отключено: 0.
 auth0.com
 cdn.openaimerge.com
 cdn.workos.com
@@ -50,9 +38,6 @@ setup.workos.com
 sora.com
 turn.livekit.cloud
 workos.imgix.net
-
-# === claude.ai ===
-# Домены. Активно: 26. Отключено: 0.
 ant.dev
 anthropic.com
 anthropic.qualtrics.com
@@ -79,9 +64,6 @@ modelcontextprotocol.io
 modelcontextprotocol.net
 modelcontextprotocol.org
 servd-anthropic-website.b-cdn.net
-
-# === copilot.com ===
-# Домены. Активно: 24. Отключено: 23.
 acctcdnmsftuswe2.azureedge.net
 acctcdnvzeuno.azureedge.net
 api.github.com
@@ -106,38 +88,6 @@ origin-tracker.githubusercontent.com
 proxy.individual.githubcopilot.com
 sapphire.api.microsoftapp.net
 services.bingapis.com
-# Может мешать работе: Microsoft 365 / Office Online и вход.
-# browser.events.data.microsoft.com
-# cdn.odc.officeapps.live.com
-# copilot.microsoft.com
-# dl.delivery.mp.microsoft.com
-# do.dsp.mp.microsoft.com
-# edge.microsoft.com
-# fpt2.microsoft.com
-# graph.microsoft.com
-# location.microsoft.com
-# login.microsoft.com
-# logincdn.msauth.net
-# odc.officeapps.live.com
-# privacy.microsoft.com
-# self.events.data.microsoft.com
-# substrate.office.com
-# Может мешать работе: Microsoft 365 / Office Online и вход, Microsoft Fabric.
-# login.windows.net
-# Может мешать работе: Microsoft 365 / Office Online и вход, Microsoft Fabric, Power Apps / Power Automate / Power Platform.
-# login.live.com
-# login.microsoftonline.com
-# Может мешать работе: Microsoft 365 / Office Online и вход, Outlook / Exchange Online, Power BI / Power Query.
-# office.com
-# Может мешать работе: Microsoft 365 / Office Online и вход, Outlook / Exchange Online, Teams / Skype, Power Apps / Power Automate / Power Platform.
-# cloud.microsoft
-# Может мешать работе: Microsoft 365 / Office Online и вход, Power Apps / Power Automate / Power Platform.
-# copilot.cloud.microsoft
-# static.microsoft
-# usercontent.microsoft
-
-# === cursor.com ===
-# Домены. Активно: 7. Отключено: 0.
 anysphere-binaries.s3.us-east-1.amazonaws.com
 cursor-cdn.com
 cursor.com
@@ -145,19 +95,10 @@ cursor.sh
 cursorapi.com
 cursorvm.com
 todesktop.com
-
-# === deepl.com ===
-# Домены. Активно: 2. Отключено: 0.
 deepl.com
 linguee.com
-
-# === duck.ai ===
-# Домены. Активно: 2. Отключено: 0.
 duck.ai
 improving.duckduckgo.com
-
-# === gemini.google.com ===
-# Домены. Активно: 40. Отключено: 0.
 ai.google.dev
 aida.googleapis.com
 aisandbox-pa.googleapis.com
@@ -198,22 +139,13 @@ signaler-pa.clients6.google.com
 speechs3proto2-pa.googleapis.com
 stitch.withgoogle.com
 waa-pa.clients6.google.com
-
-# === grammarly.com ===
-# Домены. Активно: 2. Отключено: 0.
 grammarly.com
 grammarly.io
-
-# === grok.com ===
-# Домены. Активно: 5. Отключено: 0.
 grok.com
 grok.x.com
 grokipedia.com
 grokusercontent.com
 x.ai
-
-# === notion.com ===
-# Домены. Активно: 15. Отключено: 0.
 code.gist.build
 hellonotion.com
 http-inputs-notion.splunkcloud.com
@@ -229,9 +161,6 @@ notion.site
 notion.so
 notionup.com
 notionusercontent.com
-
-# === openrouter.ai ===
-# Домены. Активно: 9. Отключено: 0.
 cdnjs.cloudflare.com
 cerebras.ai
 groq.com
@@ -241,25 +170,13 @@ openrouter.ai
 sanity.io
 stripe.com
 stripe.network
-
-# === perplexity.ai ===
-# Домены. Активно: 6. Отключено: 0.
 cloudflareaccess.com
 cloudinary.com
 perplexity.ai
 perplexity.com
 ppl-ai-file-upload.s3.amazonaws.com
 pplx.ai
-
-# === scira.ai ===
-# Домены. Активно: 1. Отключено: 0.
 scira.ai
-
-# === t3.chat ===
-# Домены. Активно: 1. Отключено: 0.
 t3.chat
-
-# === trae.ai ===
-# Домены. Активно: 2. Отключено: 0.
 mchost.guru
 trae.ai
