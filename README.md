@@ -20,7 +20,7 @@
 3. Нажмите **+**, затем **Save & Apply**.
 
 ```text
-https://raw.githubusercontent.com/yazmann/iplist-ai-zeroblock-for-office365/refs/heads/main/iplist-ai-zeroblock-for-office365.txt
+https://raw.githubusercontent.com/yazmann/iplist-ai-zeroblock-for-office365/main/ai.txt
 ```
 
 Выключенные адреса собраны в конце каждой группы и отмечены знаком `#`. Если редактируете свою копию файла, можно включить нужный адрес, убрав в начале строки знак `#` и пробел. После этого перебои с Microsoft 365 могут вернуться.
