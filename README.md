@@ -27,7 +27,7 @@
 https://raw.githubusercontent.com/yazmann/iplist-zeroblock-ai-only-domains/refs/heads/main/d.txt
 ```
 
-Этот TXT содержит по одному домену на строку. Прямая ссылка открывается без перенаправления. Те же домены доступны в [JSON для User Lists](https://raw.githubusercontent.com/yazmann/iplist-zeroblock-ai-only-domains/refs/heads/main/d.json). Подключайте один из двух файлов.
+Этот TXT содержит по одному домену на строку. Прямая ссылка открывается без перенаправления. Те же домены доступны в [JSON](https://raw.githubusercontent.com/yazmann/iplist-zeroblock-ai-only-domains/refs/heads/main/d.json) и [TXT в формате AdGuard (`||example.com^`)](https://raw.githubusercontent.com/yazmann/iplist-zeroblock-ai-only-domains/main/d-adguard.txt). Для **User Lists** выберите один вариант.
 
 Если роутер не может скачать список, откройте TXT, скопируйте его содержимое и вставьте в **User Domains Input → Text**. Уберите ссылку на доменный список из **User Lists** на время этой проверки. [Список с группами и пояснениями](./ai-only-domains.txt)
 
